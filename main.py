@@ -1,7 +1,7 @@
 """
 api/main.py
 =================================
-FastAPI REST API for the Keyword Extractor system.
+FastAPI REST API for the Keyword Extractor system..
 
 Endpoints:
   POST /extract         – Extract keywords from text
