@@ -1,4 +1,4 @@
-# Intelligent Keyword Extractor AI 🔬
+# Intelligent Keyword Extractor AI.. 🔬
 
 An advanced, production-grade Natural Language Processing (NLP) pipeline designed to extract high-quality keywords and keyphrases from research papers, articles, and technical documents.
 
